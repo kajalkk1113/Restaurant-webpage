@@ -1,0 +1,119 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    font-family: Arial, sans-serif;
+    background: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)), 
+                url('https://i.pinimg.com/1200x/4c/fc/cd/4cfccdae5f12b69084efa4d4a9c16e6a.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+form {
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 280px;
+    margin: 100px auto;
+}
+
+input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+input:focus{
+    border-color: green;
+    border-width: 2px;
+}
+
+button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+
+h1{
+    text-align: center;
+}
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 800px;
+    margin: 50px auto;
+}
+
+.food-card {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: scale(1.05);
+}
+
+.food-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.details-box {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 320px;
+    margin: 100px auto;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.details-box img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.full {
+    color: green;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.half {
+    color: orange;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.details-box input {
+    width: 65%;
+    display: inline-block;
+}
+
+.details-box button {
+    display: inline-block;
+}
+
+.details-box p {
+    margin: 10px 0;
+}
+
+
